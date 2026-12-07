@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冯易鑫 | 三峡大学水利工程学院 个人学术主页</title>
+  <meta name="description" content="冯易鑫，三峡大学水利工程学院副教授，固体力学博士。研究方向：水工复合材料损伤失效、超导电磁固体力学、复合材料细观力学、聚类降阶多尺度计算、数据（AI）驱动计算力学。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-monogram" aria-hidden="true">YF</span>
+        <span class="brand-text">
+          <span class="brand-name" id="brandName">冯易鑫</span>
+          <span class="brand-sub" id="brandSub">Yixin Feng · CTGU</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <!-- Populated by app.js -->
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="control-btn lang-btn" id="langToggle" aria-label="Switch language">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langToggleText">EN</span>
+        </button>
+
+        <button type="button" class="control-btn icon-only" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button type="button" class="control-btn icon-only menu-btn" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="container mobile-nav-links" id="mobileNavLinks" aria-label="Mobile Navigation"></nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <div class="hero-eyebrow" id="heroTitle"></div>
+          <h1 class="hero-name" id="heroName"></h1>
+          <div class="hero-affiliations" id="heroAffiliations"></div>
+          <p class="hero-tagline" id="heroTagline"></p>
+
+          <div class="hero-keywords" id="heroKeywords"></div>
+
+          <div class="hero-links" id="heroLinks"></div>
+
+          <div class="hero-metrics" id="heroMetrics"></div>
+        </div>
+
+        <aside class="hero-portrait-card">
+          <div class="portrait-frame">
+            <img id="heroAvatar" src="assets/avatar.jpg" alt="Yixin Feng Portrait" loading="eager" />
+          </div>
+          <div class="portrait-meta" id="portraitMeta"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Recent News -->
+    <section class="section" id="about">
+      <div class="container about-news-grid">
+        <div class="about-col">
+          <div class="section-header">
+            <span class="section-kicker" id="aboutKicker">PROFILE</span>
+            <h2 class="section-title" id="aboutTitle">个人简介</h2>
+          </div>
+          <div class="bio-prose" id="bioProse"></div>
+        </div>
+
+        <div class="news-col" id="news">
+          <div class="section-header">
+            <span class="section-kicker" id="newsKicker">UPDATES</span>
+            <h2 class="section-title" id="newsTitle">最新动态</h2>
+          </div>
+          <ol class="news-list" id="newsList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Pillars -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-header section-header-wide">
+          <div>
+            <span class="section-kicker" id="researchKicker">RESEARCH PILLARS</span>
+            <h2 class="section-title" id="researchTitle">研究方向</h2>
+          </div>
+          <p class="section-subtitle" id="researchSubtitle"></p>
+        </div>
+
+        <div class="research-grid" id="researchGrid"></div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header section-header-wide">
+          <div>
+            <span class="section-kicker" id="pubsKicker">PUBLICATIONS</span>
+            <h2 class="section-title" id="pubsTitle">学术论文</h2>
+          </div>
+          <p class="section-subtitle" id="pubsSubtitle"></p>
+        </div>
+
+        <div class="pubs-toolbar">
+          <div class="filter-group" id="categoryFilters" role="tablist" aria-label="Research category filter"></div>
+          <div class="toolbar-secondary">
+            <div class="role-filters" id="roleFilters" role="group" aria-label="Author role filter"></div>
+            <div class="search-wrap">
+              <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="pubSearch" class="search-input" autocomplete="off" />
+            </div>
+          </div>
+        </div>
+
+        <div class="pubs-meta-bar">
+          <span class="pubs-count" id="pubsCount"></span>
+        </div>
+
+        <div class="pubs-list" id="pubsList"></div>
+      </div>
+    </section>
+
+    <!-- Projects & Funding -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" id="projectsKicker">FUNDING &amp; GRANTS</span>
+          <h2 class="section-title" id="projectsTitle">科研项目</h2>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Biography & Honors -->
+    <section class="section" id="biography">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" id="bioKicker">CURRICULUM VITAE</span>
+          <h2 class="section-title" id="bioTitle">履历与荣誉</h2>
+        </div>
+
+        <div class="cv-grid">
+          <div class="cv-card">
+            <h3 class="cv-card-title" id="eduTitle">教育经历</h3>
+            <ol class="timeline" id="eduTimeline"></ol>
+          </div>
+          <div class="cv-card">
+            <h3 class="cv-card-title" id="expTitle">工作经历</h3>
+            <ol class="timeline" id="expTimeline"></ol>
+          </div>
+        </div>
+
+        <div class="honors-wrap">
+          <h3 class="cv-card-title" id="honorsTitle">学术会议与荣誉</h3>
+          <div class="honors-list" id="honorsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions & Collaboration -->
+    <section class="section section-alt" id="admissions">
+      <div class="container">
+        <div class="admissions-split-grid" id="admissionsSplitGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand" id="footerBrand"></p>
+        <p class="footer-note" id="footerNote"></p>
+      </div>
+      <div class="footer-right">
+        <span class="footer-updated" id="footerUpdated"></span>
+        <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Figure Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
